@@ -9,3 +9,5 @@
 # resources/migrations/*_update_migrations.yaml merge=yaml-migrations
 *.jar filter=lfs diff=lfs merge=lfs -text
 *.zip filter=lfs diff=lfs merge=lfs -text
+*.tar.gz filter=lfs diff=lfs merge=lfs -text
+*.exe filter=lfs diff=lfs merge=lfs -text
